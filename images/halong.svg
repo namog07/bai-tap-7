@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#bde0fe"/><circle cx="650" cy="90" r="55" fill="#ffd166"/>
+<rect y="280" width="800" height="220" fill="#2389a6"/>
+<path d="M0 360Q120 280 230 360T460 350T700 350T900 360V500H0Z" fill="#75c9d8"/>
+<path d="M80 310L170 100 260 310ZM390 320L500 90 610 320ZM570 330L650 160 730 330Z" fill="#52796f"/>
+<text x="400" y="60" text-anchor="middle" font-family="Arial" font-size="42" fill="#123">Ha Long Bay</text>
+</svg>

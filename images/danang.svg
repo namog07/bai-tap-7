@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#cdeffd"/><circle cx="650" cy="90" r="55" fill="#ffd166"/>
+<path d="M0 270L190 120 340 270 500 110 800 270V500H0Z" fill="#557a5d"/>
+<rect y="300" width="800" height="200" fill="#1597b7"/>
+<path d="M0 340Q150 300 300 340T600 340T900 340" fill="none" stroke="#d9f0ff" stroke-width="20"/>
+<text x="400" y="60" text-anchor="middle" font-family="Arial" font-size="42" fill="#123">Da Nang</text>
+</svg>

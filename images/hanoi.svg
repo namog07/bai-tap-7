@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#d9f0ff"/><circle cx="650" cy="100" r="55" fill="#ffd166"/>
+<rect y="365" width="800" height="135" fill="#78c091"/>
+<path d="M120 365V210h560v155M190 210V150h420v60M245 150v-80h310v80" fill="#c95c5c" stroke="#6b2d2d" stroke-width="8"/>
+<text x="400" y="55" text-anchor="middle" font-family="Arial" font-size="42" fill="#123">Hanoi</text>
+</svg>

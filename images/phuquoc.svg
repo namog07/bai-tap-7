@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#ffb4a2"/><circle cx="400" cy="230" r="75" fill="#ffd166"/>
+<rect y="300" width="800" height="200" fill="#286c7d"/>
+<path d="M0 340Q150 300 300 340T600 340T900 340" fill="none" stroke="#f8d49d" stroke-width="18"/>
+<path d="M0 420Q200 380 400 420T800 420" fill="none" stroke="#63b7c5" stroke-width="20"/>
+<text x="400" y="65" text-anchor="middle" font-family="Arial" font-size="42" fill="#123">Phu Quoc</text>
+</svg>
